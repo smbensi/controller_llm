@@ -1,0 +1,41 @@
+[
+  {
+    "name": "call",
+    "description": "Initiate a phone call to a saved contact.",
+    "spellings": ["call", "ring", "phone", "dial"],
+    "sequence": ["WAKEWORD", "call"],
+    "n_slots": 1,
+    "slot_types": ["users"],
+    "examples": [
+      "call Alice",
+      "ring John on speaker",
+      "phone the office"
+    ]
+  },
+  {
+    "name": "move",
+    "description": "Move the robot to a specified location waypoint.",
+    "spellings": ["go to", "move to", "head to", "drive to"],
+    "sequence": ["WAKEWORD", "move"],
+    "n_slots": 1,
+    "slot_types": ["locations"],
+    "examples": [
+      "move to the kitchen",
+      "go to docking station",
+      "head to the lab"
+    ]
+  },
+  {
+    "name": "status_report",
+    "description": "Provide a summarized status report of all systems.",
+    "spellings": ["status", "report", "diagnostics", "health check"],
+    "sequence": ["WAKEWORD", "status"],
+    "n_slots": 0,
+    "slot_types": [],
+    "examples": [
+      "give me a status update",
+      "run diagnostics",
+      "status report please"
+    ]
+  }
+]
